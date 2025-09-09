@@ -55,3 +55,14 @@ JSON_DIR = "moves"  # Change this path as needed
 2. **Navigation**: Traverses the move tree based on player input
 3. **Suggestions**: Recommends the most common reply (first child in sorted order)
 4. **Flexibility**: Allows players to deviate from book moves when desired
+
+## License
+
+This project is open source. Feel free to modify and distribute according to your needs.
+
+## Contributing
+
+Contributions welcome! Areas for improvement:
+- Additional opening databases
+- Simple UI
+- Mobile/web versions
